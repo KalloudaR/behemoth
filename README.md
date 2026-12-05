@@ -11,7 +11,8 @@ This version does not install over that one.
 
 ## What it connects to
 
-The provider you enter, and themoviedb.org only if you add your own key. There are no ads and no tracking.
+The provider you enter, and themoviedb.org only if you add your own key. Every 6 hours or so it also asks GitHub
+(api.github.com) whether a newer Behemoth is out, and asks you before installing it. There are no ads and no tracking.
 
 ## Building
 
